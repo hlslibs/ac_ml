@@ -2,11 +2,11 @@
  *                                                                        *
  *  Catapult(R) Machine Learning Reference Design Library                 *
  *                                                                        *
- *  Software Version: 2026.3                                              *
+ *  Software Version: 2026.4                                              *
  *                                                                        *
- *  Release Date    : Tue Nov 17 14:38:47 PST 2026                        *
+ *  Release Date    : Sun Nov 29 00:35:19 PST 2026                        *
  *  Release Type    : Production Release                                  *
- *  Release Build   : 2026.3.2                                            *
+ *  Release Build   : 2026.4.0                                            *
  *                                                                        *
  *  Copyright  Siemens                                                *
  *                                                                        *
